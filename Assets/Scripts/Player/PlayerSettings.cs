@@ -8,10 +8,10 @@ public class PlayerSettings : MonoBehaviour
     [field: SerializeField, Min(0)] public float Downforce = 0.1f;
     [field: SerializeField, Min(0)] public float GravityFactor = 1f;
 
-    [Header("Surface Checker")]
-    [field: SerializeField] public float RayHeidthOffset = 0.05f;
-    [field: SerializeField, Min(0)] public float RayWidthOffset = 0.45f;
-    [field: SerializeField, Min(0)] public float RayDistance = 0.1f;
+    [Header("Ground Checker")]
+    [field: SerializeField] public float GroundRaysHeidthOffset = 0.05f;
+    [field: SerializeField, Min(0)] public float GroundRaysWidthOffset = 0.45f;
+    [field: SerializeField, Min(0)] public float GroundRaysLength = 0.1f;
 
     [Header("Rotation")]
     [field: SerializeField, Min(0)] public float HorizontalSensitivity = 5f;

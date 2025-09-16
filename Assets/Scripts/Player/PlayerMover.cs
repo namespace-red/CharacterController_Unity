@@ -13,7 +13,7 @@ public class PlayerMover : IMovable
         _characterController = characterController ? characterController : throw new ArgumentNullException(nameof(characterController));
         _settings = playerSettings ? playerSettings : throw new ArgumentNullException(nameof(playerSettings));
         _transform = _characterController.transform;
-        _slopeHandler = new CharacterSlopeHandler(_settings, _transform);
+        _slopeHandler = new PlayerSlopeHandler(_settings, _transform);
     }
 
     public void Move(Vector3 direction)
